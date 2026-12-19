@@ -1,0 +1,49 @@
+:root {
+  --color-bg: #242727;
+  --color-surface: #3a3e3e;
+  --color-text: #edecec;
+  --color-brand: #6d9bd6;
+  --color-brand-hover: #82b9db;
+  --color-highlight: #d2d2d217;
+  --color-mute: #858484;
+}
+
+@font-face {
+  font-family: 'inter';
+  src: url('/Inter-VariableFont_opsz,wght.ttf');
+}
+
+html, body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: 'inter', sans-serif;
+}
+
+h1 {
+  font-size: 3.5em;
+}
+
+h2 {
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+  margin-top: 3rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+a {
+  color: var(--color-brand);
+  text-decoration: none;
+  transition: 200ms ease;
+}
+
+a:hover {
+  color: var(--color-brand-hover);
+  text-decoration: underline;
+}
+
+*::selection {
+  background-color: var(--color-highlight);
+}

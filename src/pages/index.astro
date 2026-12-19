@@ -1,0 +1,48 @@
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="goobusthenoobus">
+  <h1>goobusthenoobus</h1>
+  <p class="larp">building, coder, larper</p>
+  <h2>hi i'm david :D</h2>
+  <p>
+    I'm an amateur programmer, and an even more amateur chess player.
+  </p>
+  <p>
+    I do coding for fun I guess. I like using low-level languages, like C++ 
+    and Rust, though I am more proficient at C++. I also like making
+    websites, like this one. I am also into [programming] language design.
+  </p>
+
+  <a href="/projects">
+    Check out my projects →
+  </a>
+  <h2>chess</h2>
+  <p>
+    You can find on chess.com <a href="https://chess.com/members/goobusthenoobus">here</a>. Add 
+    me if you'd like :)
+  </p>
+  <div id="chess">
+    <h3>live chess ratings</h3>
+    <p>fetched live from chess.com. status: <span class="chess-status">not fetching</span></p>
+    <div class="tc">
+      <p>rapid: <span id="rapid"></span></p>
+      <p>blitz: <span id="blitz"></span></p>
+      <p>bullet: <span id="bullet"></span></p>
+      <p>daily: <span id="daily"></span></p>
+    </div>
+  </div>
+  <h2>find me</h2>
+  <ul>
+    <li><a href="https://discord.com/users/1132048065675669595">discord</a></li>
+    <li><a href="https://chess.com/members/goobusthenoobus">chess.com</a></li>
+    <li><a href="https://github.com/GoobusTheNoobus">the (git)hub</a></li>
+  </ul>
+</Layout>
+<style>
+  .larp {
+    color: var(--color-mute);
+    font-style: italic;
+  }
+</style>
